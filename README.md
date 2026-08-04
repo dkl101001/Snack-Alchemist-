@@ -1,105 +1,82 @@
-# Snack-Alchemist-
+<!-- SPDX-License-Identifier: Apache-2.0 -->
 
-🧪 Snack Alchemist
+# Snack Alchemist
 
-Snack Alchemist is an experimental food R&D playground exploring flavor, texture, preservation, and the occasional bad idea taken seriously.
+**Experimental food R&D playground**
 
-This repository is not a product catalog.
-It’s a workshop.
+Snack Alchemist explores flavor, texture, preservation, and playful transformation through small simulations, documented batches, and deliberately bounded experiments.
 
-We use simple simulations, batch experiments, and intentionally playful constraints to explore how snacks behave under transformation — especially freeze-drying, dehydration, and other methods that blur the line between science and mischief.
+This is a workshop—not a product catalog, validated food-safety program, nutrition authority, or production recipe database.
 
-Some ideas become great snacks.
-Some become cautionary tales.
-Both are valuable.
+## Repository role
 
-⸻
+Snack Alchemist is independent from the BLOOMCORE organismal repositories. It shares a clear documentation grammar—role, boundaries, evidence, and license lookup—without inheriting BLOOMCORE terminology, claims, or authority.
 
-What lives here
+## Workshop philosophy
 
-This repo may include:
-	•	🧠 Flavor & texture simulations (CPU-friendly, hackable)
-	•	🧊 Freeze-drying experiments and batch logs
-	•	📊 Data-first R&D notebooks and scripts
-	•	🧪 Toy models that explore tradeoffs (flavor vs. structure vs. stability)
-	•	🍝 Occasionally cursed concepts presented with full sincerity
+- Play is a valid way to discover a better question.
+- Transparency beats borrowed authority.
+- Bad ideas are allowed when their assumptions and risks are visible.
+- Negative results are useful results.
+- If an experiment is fun, it should also be inspectable and repeatable.
 
-Nothing here claims to be predictive science.
-Everything here is meant to be explorable.
+## Begin here
 
-⸻
+1. Read [`EXPERIMENT_SAFETY.md`](EXPERIMENT_SAFETY.md) before handling or tasting experimental food.
+2. Use [`docs/EXPERIMENT_RECORD_TEMPLATE.md`](docs/EXPERIMENT_RECORD_TEMPLATE.md) to record a batch.
+3. Treat simulations as idea generators, not predictions of safety or commercial performance.
 
-Philosophy
+## Experiment lifecycle
 
-Snack Alchemist operates on a few simple rules:
-	•	Play is a valid research method
-	•	Transparency beats authority
-	•	Bad ideas are allowed (sometimes encouraged)
-	•	If it’s fun, it should be forkable
+```mermaid
+flowchart LR
+  Q["Question"] --> H["Bounded hypothesis"]
+  H --> P["Safety and allergen review"]
+  P --> B["Documented batch or simulation"]
+  B --> O["Observation"]
+  O --> D{"Disposition"}
+  D -->|repeat| H
+  D -->|retain| R["Versioned record"]
+  D -->|reject| X["Failure note"]
+```
 
-This project exists to lower the barrier between:
-	•	food science
-	•	creative experimentation
-	•	and people who just want to see what happens if you try it
+## What may live here
 
-⸻
+- flavor and texture simulations;
+- freeze-drying or dehydration experiment records;
+- data-first notebooks and scripts;
+- small models exploring tradeoffs;
+- negative results and failure notes; and
+- strange ideas presented with transparent assumptions.
 
-Getting started
+## What is excluded
 
-Most tools in this repo are designed to run on a normal laptop.
+- unqualified food-safety advice;
+- claims that a simulation validates an edible process;
+- unlabeled allergen exposure;
+- production, manufacturing, shelf-life, or regulatory claims without appropriate evidence; and
+- unsupported nutrition or health claims.
 
-Typical setup:
+## Evidence standard
 
-python -m pip install numpy
+Every result should distinguish:
 
-Example (if present):
+- **simulation:** a computational exploration;
+- **observation:** something recorded during a specific batch;
+- **repeat:** a result observed again under declared conditions;
+- **external evidence:** a cited source or qualified evaluation; and
+- **unknown:** a question the current experiment cannot answer.
 
-python examples/run_demo.py
+An interesting result is not automatically safe, reproducible, nutritious, scalable, or commercially viable.
 
-If a script runs, writes a CSV, and makes you raise an eyebrow — it’s working as intended.
+## Current repository status
 
-⸻
+The current repository is documentation-only. No runnable experiment code, validated recipes, batch data, or production process is present yet.
 
-What this is not
-	•	❌ Not validated food safety guidance
-	•	❌ Not a production recipe database
-	•	❌ Not a nutrition authority
-	•	❌ Not optimized for scale or manufacturing
+## License
 
-If you’re looking for certainty, this repo will disappoint you.
-If you’re looking for insight through experimentation, welcome.
+The verified repository license is **Apache License 2.0**. See [`LICENSE`](LICENSE). The earlier README referred to an MIT/Apache dual license, but no MIT license text or file was present; this documentation follows the license actually supplied with the repository.
 
-⸻
+Copyright and attribution notices must be preserved as required by Apache-2.0.
 
-License
-
-This project is dual-licensed under:
-	•	MIT License
-	•	Apache License 2.0
-
-You may use, modify, remix, and share — responsibly and creatively.
-
-See LICENSE-MIT, LICENSE-APACHE, and NOTICE for details.
-
-⸻
-
-Attribution & spirit
-
-Originally developed as part of Snack Alchemist — a brand and mindset centered on transformation, curiosity, and respectful irreverence.
-
-If you build something cool from this:
-	•	tell people where it came from
-	•	don’t oversell it
-	•	and have fun
-
-⸻
-
-Final note
-
-Some snacks are engineered.
-Some are discovered.
-Some are accidents worth repeating.
-
-This repository exists for all three.
-
-🧊🔥🧪
+Some snacks are engineered. Some are discovered. Some are accidents worth recording before anyone tries them twice.
